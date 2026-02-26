@@ -14,7 +14,7 @@ textblob==0.17.1
 vaderSentiment==3.3.2
 sentence-transformers==2.2.2
 datasets==2.14.6
-nltk==3.8.1
+nltk==3.9.2
 spacy==3.7.2
 googlesearch-python==1.2.3
 python-dotenv==1.0.0
